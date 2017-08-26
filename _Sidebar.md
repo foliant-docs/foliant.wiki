@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Installation]]
+* [[Getting Started]]
 * [[Running Foliant in Docker]]
 * [[Command Reference]]
 * [[Project Directory Structure]]
