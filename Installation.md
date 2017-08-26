@@ -1,4 +1,4 @@
-> Note: You can save a hell lot of time installing Foliant and its dependencies by [running it in Docker](Running Foliant in Docker).
+> Note: You can save a hell lot of time installing Foliant and its dependencies by [running it in Docker](Running-Foliant-in-Docker).
 
 1.  Install Foliant with pip:
 
