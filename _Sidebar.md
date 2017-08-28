@@ -8,3 +8,5 @@
 * [[Uploading to Google Drive]]
 * [[Embedding seqdiag Diagrams]]
 * [[Troubleshooting]]
+* Dev Guides
+  * [[Adding a Diagram Backend]]
