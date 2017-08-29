@@ -1,6 +1,10 @@
-Starting with Foliant 0.4.2, adding new diagram backends is next to trivial. Here's a quick tutorial that will help you learn how to implement support of a diagram backend in Foliant.
+Starting with Foliant 0.4.2, adding new diagram backends is next to trivial.
 
-We will use PlantUML as an example. 
+You have the submodule `foliant.diagrams` that finds diagram definitions and feeds them to *diagram processors*. A diagram processor is a submodule of `foliant.diagrams` that is responsible for turning the diagram definition into an actual image of a diagram.
+
+A diagram processor must implement `process_diagram(caption, body, src_dir, diag_dir_name, diag_id)` function. Typically, this function just calls a shell command corresponding to the diagram type. 
+
+Here's a quick tutorial that will help you learn how to implement support of a diagram backend in Foliant. We will use PlantUML as an example. 
 
 1. Copy `seqdiag.py` from `foliant/diagrams` to `foliant/diagrams/plantuml.py`. Here's what's in this file:
 
