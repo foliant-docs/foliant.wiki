@@ -67,6 +67,8 @@ For historic reasons, all config values should be strings, even if they *mean* a
 
 # main.yaml
 
+> Important! `main.yaml` is deprecated since 0.4.3. Use `chapters` key in `config.json` instead. 
+
 Contents file. Here, you define the order of the chapters of your project:
 
 ```yaml
