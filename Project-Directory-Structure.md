@@ -2,7 +2,6 @@ For Foliant to be able to build your docs, your project must conform to a partic
 
     .
     │   config.json
-    │   main.yaml
     │
     ├───references
     │       ref.docx
@@ -37,6 +36,10 @@ Config file, mostly for Pandoc.
     "file_name": "Dolor_sit_amet",    // Output file name. If not set, slugified
                                       // `title` is used.
     "second_title": "Dolor sit amet", // Document subtitle.
+    "chapters":[                      // Chapters of your project in the order they
+        "intro",                      // will appear in the document. Each entry
+        "chapter1"                    // corresponds to a .md file in "sources" dir.
+    ]
     "lang": "english",                // Document language, "russian" or "english."
                                       // If not specified, "russian" is used.
     "company": "My Company",          // Your company name to fill in latex template.
