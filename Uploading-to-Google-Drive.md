@@ -21,4 +21,5 @@ provide you this file as well. If not, here's how you get it:
 1. Press **OK** button
 1. The line with data will appear. Press **Download json file** button
 
-> **Important!** Don't show, upload, or pass to third parties this json file. Is called secrets for a reason.
+> **Important**
+> Don't show, upload, or pass to third parties this json file. Is called secrets for a reason.
