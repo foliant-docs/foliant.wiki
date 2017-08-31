@@ -7,7 +7,7 @@ Foliant looks for `client_secrets.json` file in the current directory.
 
 Client secret file is obtained through Google API Console. You probably don't
 need to obtain it yourself. The person who told you to use Foliant should
-provide you this file as well. If not, here 11 simple steps:
+provide you this file as well. If not, here's how you get it:
 
 1. Open [https://console.developers.google.com/](https://console.developers.google.com/) page in your browser
 1. Open **Library** tab
@@ -21,4 +21,4 @@ provide you this file as well. If not, here 11 simple steps:
 1. Press **OK** button
 1. The line with data will appear. Press **Download json file** button
 
-IMPORTANT! Don't show, upload or pass to third parties this json file! It's client_secrets!
+> **Important!** Don't show, upload, or pass to third parties this json file. Is called secrets for a reason.
