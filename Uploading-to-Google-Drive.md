@@ -13,11 +13,11 @@ provide you this file as well. If not, here 11 simple steps:
 1. Open **Library** tab
 1. Choose *Drive API* in *G Suite API* section
 1. Press **Turn on** button
-1. Open **Account data** tab
-1. Press **Account data** button
-1. Choose *OAuth client id*
+1. Open **Credentials** tab
+1. Press **Create credentials** button
+1. Choose *OAuth client ID*
 1. Choose *Other* application type
-1. Enter app namу (any you want and understand in the future)
+1. Enter app name (any you want and understand in the future)
 1. Press **OK** button
 1. The line with data will appear. Press **Download json file** button
 
