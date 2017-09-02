@@ -9,5 +9,6 @@
 * [[Embedding seqdiag Diagrams]]
 * [[Troubleshooting]]
 * Dev Guides
+  * [[General Concepts]]
   * [[Testing Code Modifications]]
   * [[Adding a Diagram Backend]]
